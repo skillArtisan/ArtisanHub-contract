@@ -1,4 +1,4 @@
-//! State definitions and data structures for the OwoWork contract
+//! State definitions and data structures for the ArtisanHub contract
 
 use soroban_sdk::{contracttype, Address, String, Symbol};
 

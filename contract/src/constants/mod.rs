@@ -1,4 +1,4 @@
-//! Constants and configuration for the OwoWork contract
+//! Constants and configuration for the ArtisanHub contract
 
 use soroban_sdk::{symbol_short, Symbol};
 

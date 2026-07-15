@@ -1,6 +1,6 @@
 #![no_std]
 
-//! OwoWork Contract - Job Escrow and Reputation System
+//! ArtisanHub Contract - Job Escrow and Reputation System
 //!
 //! This contract implements an escrow system for artisan services marketplace.
 //! It manages job lifecycle from creation to completion or dispute resolution,

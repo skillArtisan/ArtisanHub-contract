@@ -1,5 +1,5 @@
 @echo off
-echo Building OwoWork contract...
+echo Building ArtisanHub contract...
 echo ============================
 
 echo 1. Building contract for WASM target...
@@ -7,8 +7,8 @@ call cargo build --target wasm32-unknown-unknown --release
 
 if %errorlevel% equ 0 (
     echo ✓ Build successful!
-    echo ✓ WASM file created: target\wasm32-unknown-unknown\release\owowork_contract.wasm
-    for %%F in ("target\wasm32-unknown-unknown\release\owowork_contract.wasm") do (
+    echo ✓ WASM file created: target\wasm32-unknown-unknown\release\ArtisanHub_contract.wasm
+    for %%F in ("target\wasm32-unknown-unknown\release\ArtisanHub_contract.wasm") do (
         echo ✓ File size: %%~zF bytes
     )
 ) else (

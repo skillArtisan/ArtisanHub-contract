@@ -1,9 +1,9 @@
 #!/bin/bash
-# Build script for OwoWork Soroban contract
+# Build script for ArtisanHub Soroban contract
 
 set -e
 
-echo "Building OwoWork contract..."
+echo "Building ArtisanHub contract..."
 echo "============================"
 
 # Build for WASM target
@@ -13,7 +13,7 @@ cargo build --target wasm32-unknown-unknown --release
 # Check if build was successful
 if [ $? -eq 0 ]; then
     echo "✓ Build successful!"
-    WASM_FILE="target/wasm32-unknown-unknown/release/owowork_contract.wasm"
+    WASM_FILE="target/wasm32-unknown-unknown/release/ArtisanHub_contract.wasm"
     echo "✓ WASM file created: $WASM_FILE"
     echo "✓ File size: $(stat -f%z "$WASM_FILE" 2>/dev/null || stat -c%s "$WASM_FILE") bytes"
 else

@@ -1,4 +1,4 @@
-//! Storage access patterns for the OwoWork contract
+//! Storage access patterns for the ArtisanHub contract
 
 use soroban_sdk::{Env, Address, String};
 

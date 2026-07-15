@@ -1,4 +1,4 @@
-//! Test module for OwoWork contract
+//! Test module for ArtisanHub contract
 //! 
 //! This module provides test utilities and example test cases
 //! for the contract functionality.
